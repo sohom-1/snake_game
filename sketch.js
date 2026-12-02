@@ -227,8 +227,8 @@ function drawFrame(w) {
             r.DrawRectangle(j, i, 1, 1, i % 2 === 0 && j % 2 === 0 ? r.MAGENTA : r.BROWN);
         }
     }
-    r.DrawRectangle(50, 50, w.WIDTH - 100, w.HEIGHT - 100, r.BEIGE);
-    r.DrawRectangleLines(50, 50, w.WIDTH - 100, w.HEIGHT - 100, r.BLACK);
+    r.DrawRectangle(60, 60, w.WIDTH - 120, w.HEIGHT - 120, r.BEIGE);
+    r.DrawRectangleLines(60, 60, w.WIDTH - 120, w.HEIGHT - 120, r.BLACK);
 }
 
 function writeScore(world) {
